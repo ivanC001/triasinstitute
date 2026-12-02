@@ -1,3 +1,9 @@
+# Actualización TRIAS · 2 de diciembre de 2026
+
+- WhatsApp cambiado de +55 11 91428-5660 a **+55 11 91778-6600** en la principal (botón del banner "Próximos cursos", botón flotante y formularios) y en Conferencista (tarjeta de contacto, botón flotante y formulario de reserva).
+
+Archivos a subir: `index.html`, `js/interactive.js`, `conferencista/index.html`, `conferencista/js/main.js`.
+
 # Actualización TRIAS · 27 de noviembre de 2026
 
 - Facebook de TRIAS agregado como primera red en el pie de la principal, Conferencista y Eventos: `https://www.facebook.com/people/Trias/61594356090199/` (dirección limpia del enlace compartido por el cliente, sin parámetros de rastreo).

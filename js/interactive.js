@@ -396,7 +396,7 @@ function showToast(message, title = "¡Solicitud Recibida!") {
 // CONFIGURACIÓN DE WHATSAPP OFICIAL TRIAS INSTITUTE
 // ==========================================================================
 const TRIAS_WHATSAPP_CONFIG = {
-  phoneNumber: "5511914285660", // WhatsApp oficial Trias Institute (+55 11 91428-5660)
+  phoneNumber: "5511917786600", // WhatsApp oficial Trias Institute (+55 11 91778-6600)
   
   getWhatsAppUrl: function(message) {
     return `https://api.whatsapp.com/send?phone=${this.phoneNumber}&text=${encodeURIComponent(message)}`;
