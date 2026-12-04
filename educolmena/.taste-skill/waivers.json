@@ -1,0 +1,12 @@
+[
+  {
+    "check": "card-layout",
+    "target": "ul.cards.cards--more",
+    "reason": "las nueve lineas de investigacion son fichas de fotografia (la grilla de trabajos del plan de servicio), cada una con su propia foto; no hay fragmento de interfaz que variar"
+  },
+  {
+    "check": "placeholder",
+    "target": "h2#movimiento-h",
+    "reason": "pagina en espanol: TODO es la palabra todo (Nadie sabe todo) puesta en mayusculas por el estilo, no un marcador pendiente"
+  }
+]

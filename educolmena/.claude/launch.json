@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "educolmena", "runtimeExecutable": "node", "runtimeArgs": ["C:/Users/IVN_CAL/AppData/Local/Temp/claude/232805f26afd87cc/f48b70e7-76de-4334-99f5-f912d518f5ba/scratchpad/serve.mjs", "D:/ARCHIVO FUCAE/EDUCOLMENA", "4173"], "port": 4173 }
+  ]
+}

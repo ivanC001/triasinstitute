@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "id": "picture-develops",
+      "at": "2026-12-04T17:03:01.446Z",
+      "seed": "2b7b049e"
+    },
+    {
+      "id": "photo-chapters",
+      "at": "2026-12-04T17:03:01.446Z",
+      "seed": "2b7b049e"
+    }
+  ],
+  "palettes": [],
+  "types": [],
+  "dealt": [
+    "hanken",
+    "source-serif",
+    "geist"
+  ]
+}

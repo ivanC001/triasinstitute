@@ -1,0 +1,2256 @@
+{
+ "start": "2026-12-04T19:49:52.763Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-04T19:58:52.445Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 47,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "47 FAILs remain (not checked: check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))) (not a round: the gate has not been run by hand in this build"
+  },
+  {
+   "at": "2026-12-04T20:01:51.573Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 47,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-04T20:07:13.337Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 38,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-04T20:12:03.762Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 57,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-04T20:12:22.160Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": true
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "dir": "D:\\ARCHIVO FUCAE\\EDUCOLMENA",
+  "kind": "service",
+  "start": "2026-12-04T19:49:52.763Z",
+  "by": "start.mjs",
+  "url": null
+ },
+ "roundKey": "366d2e2dd32b7888:dffd64cf",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "366d2e2dd32b7888",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "empty-visual",
+    "where": "section#investigacion > canvas.hive-bg",
+    "msg": "the canvas shows nothing here: with it hidden the screen looks the same (it draws nothing over its ground), so the visitor sees only the ground behind it",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "section#investigacion > canvas.hive-bg"
+    ]
+   },
+   {
+    "check": "placeholder",
+    "where": "h2#movimiento-h \"NADIE SABE TODO. JUNTOS SABEMOS MÁS.\"",
+    "msg": "\"TODO\" is a placeholder left on the page",
+    "fix": "write the real words: take the name or figure from the brief, or remove the claim; no bracketed placeholder ships",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "placeholder"
+    ],
+    "wheres": [
+     "h2#movimiento-h \"NADIE SABE TODO. JUNTOS SABEMOS MÁS.\""
+    ]
+   },
+   {
+    "check": "spill",
+    "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\"",
+    "msg": "runs 215px past the bottom edge of the panel it sits on (section#comunidad > div.wrap > div.overlap > figure.overlap__band) (and 3 more like it: li.ocard:nth-of-type(2), li.ocard:nth-of-type(3), li.ocard:nth-of-type(4))",
+    "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "spill"
+    ],
+    "wheres": [
+     "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#colmena \"UNA COMUNIDAD QUE FUNCIONA COMO UNA COLM\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on div:nth-of-type(1)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#colmena \"UNA COMUNIDAD QUE FUNCIONA COMO UNA COLM\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#investigacion \"NUEVE LÍNEAS DE INVESTIGACIÓN Cada línea\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on li.card:nth-of-type(1)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#investigacion \"NUEVE LÍNEAS DE INVESTIGACIÓN Cada línea\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD No hace falt\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on li.ocard:nth-of-type(1)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD No hace falt\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#newsletter \"EL NEWSLETTER SEMANAL DE INVESTIGACIÓN E\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on li:nth-of-type(1)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#newsletter \"EL NEWSLETTER SEMANAL DE INVESTIGACIÓN E\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#participa \"SÚMATE A LA COMUNIDAD Completa tus datos\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on div:nth-of-type(1)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#participa \"SÚMATE A LA COMUNIDAD Completa tus datos\""
+    ]
+   },
+   {
+    "check": "card-layout",
+    "where": "section#investigacion > div.wrap > ul.cards.cards--more \"FUTURO DEL TRABAJO Profesiones emergente\"",
+    "msg": "6 of 6 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+    "fix": "a card layout at most twice on a page: build the other sections another way",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-layout"
+    ],
+    "wheres": [
+     "section#investigacion > div.wrap > ul.cards.cards--more \"FUTURO DEL TRABAJO Profesiones emergente\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "3 button styles on the page: soft, fill #f8bb16, outline #f8bb16 x4 (\"Sumarme\"); soft, outline #082746 x2 (\"Ver las nueve líneas\"); soft, outline #8fa2b1 x4 (\"SOY DOCENTE\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#movimiento / section#colmena",
+    "msg": "189px between these sections, +73% against the median 109px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#movimiento / section#colmena"
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#comunidad / section#newsletter",
+    "msg": "189px between these sections, +73% against the median 109px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#comunidad / section#newsletter"
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#participa / footer.closing",
+    "msg": "0px between these sections, -100% against the median 109px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#participa / footer.closing"
+    ]
+   },
+   {
+    "check": "photo-print",
+    "where": "section#inicio \"hero-classroom.jpg\"",
+    "msg": "the photograph hero-classroom.jpg is drawn over by a print (a halftone, dither or engraving canvas) in the hero on a service page: its sky and light parts drop out to the page's ground",
+    "fix": "show the photograph plain (in colour, or greyed into the palette with CSS); a print belongs on a software page's secondary picture at most",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-print"
+    ],
+    "wheres": [
+     "section#inicio \"hero-classroom.jpg\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#comunidad \"Quiénes forman la comunidad No hace falt\"",
+    "msg": "the section is 919px tall (1 screens), 19px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#comunidad \"Quiénes forman la comunidad No hace falt\"",
+     "#comunidad section.section \"Quiénes forman la comunidad No h\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#newsletter \"El newsletter semanal de investigación e\"",
+    "msg": "the section starts at 8119px, 19px below the screen grid (9 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#newsletter \"El newsletter semanal de investigación e\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#participa \"Súmate a la comunidad Completa tus datos\"",
+    "msg": "the section starts at 9019px, 19px below the screen grid (10 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#participa \"Súmate a la comunidad Completa tus datos\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer.closing \"Cuando muchas inteligencias trabajan jun\"",
+    "msg": "the section starts at 9919px, 19px below the screen grid (11 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer.closing \"Cuando muchas inteligencias trabajan jun\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#inicio > div.hive-hero__media",
+    "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#inicio > div.hive-hero__media"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#inicio \"9 líneas de investigación abiertas a tod\"",
+    "msg": "the hero holds 2 background layers: one at most (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#inicio \"9 líneas de investigación abiertas a tod\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.closing > a.wa-float",
+    "msg": "a child of section 9 beside its .wrap is no valid background layer: not img, picture, video or canvas; position fixed, not absolute; does not span the screen from 0 to 1440px; runs outside the section box; z-index 11, not 0; covers 6% of the section height, needs 90%; not aria-hidden=\"true\" (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.closing > a.wa-float"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.wrap > div.hero-text > div.hero__text > p.hero__notice \"9 líneas de investigación abiertas a tod\"",
+    "msg": "1 text block starts on a left line at x 90, 10px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.wrap > div.hero-text > div.hero__text > p.hero__notice \"9 líneas de investigación abiertas a tod\""
+    ]
+   },
+   {
+    "check": "nav-covers",
+    "where": "footer.closing > a.wa-float",
+    "msg": "sits on top of the text \"Conectar la inteligencia colectiva inter\" while the page scrolls: part of the line shows beside it",
+    "fix": "make the fixed nav one opaque band across the whole screen, or let it scroll away with the page",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "nav-covers"
+    ],
+    "wheres": [
+     "footer.closing > a.wa-float"
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#movimiento > div.wrap.grid > figure.develop.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#movimiento > div.wrap.grid > figure.develop.span-6"
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(1) \"Misión Conectar la inteligencia colectiv\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(1) \"Misión Conectar la inteligencia colectiv\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(2) \"Fundador Hernán Sardella, investigador y\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(2) \"Fundador Hernán Sardella, investigador y\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(1) \"Un propósito común Cada integrante aport\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(1) \"Un propósito común Cada integrante aport\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(2) \"Saberes distintos Pedagogía, neurocienci\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(2) \"Saberes distintos Pedagogía, neurocienci\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(3) \"Inteligencia colectiva Las conclusiones \"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(3) \"Inteligencia colectiva Las conclusiones \""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(4) \"Autonomía Cada persona conserva su indep\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(4) \"Autonomía Cada persona conserva su indep\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(5) \"Construcción permanente Investigar, revi\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(5) \"Construcción permanente Investigar, revi\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(6) \"Valor para el ecosistema Lo que se produ\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(6) \"Valor para el ecosistema Lo que se produ\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(1) \"CALIDAD EDUCATIVA Metodologías, evaluaci\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(1) \"CALIDAD EDUCATIVA Metodologías, evaluaci\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(2) \"INTELIGENCIA ARTIFICIAL Sistemas adaptat\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(2) \"INTELIGENCIA ARTIFICIAL Sistemas adaptat\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(3) \"NEUROCIENCIAS Y APRENDIZAJE Atención, me\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(3) \"NEUROCIENCIAS Y APRENDIZAJE Atención, me\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(1) \"FUTURO DEL TRABAJO Profesiones emergente\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(1) \"FUTURO DEL TRABAJO Profesiones emergente\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(2) \"HABILIDADES HUMANAS Pensamiento crítico,\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(2) \"HABILIDADES HUMANAS Pensamiento crítico,\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(3) \"APRENDER TODA LA VIDA Educación continua\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(3) \"APRENDER TODA LA VIDA Educación continua\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(4) \"EDUCACIÓN Y DESARROLLO Cómo la educación\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(4) \"EDUCACIÓN Y DESARROLLO Cómo la educación\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(5) \"GESTIÓN Y POLÍTICAS PÚBLICAS Recursos, i\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(5) \"GESTIÓN Y POLÍTICAS PÚBLICAS Recursos, i\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(6) \"INCLUSIÓN Y EQUIDAD Barreras territorial\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(6) \"INCLUSIÓN Y EQUIDAD Barreras territorial\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(2) \"INVESTIGADORES Y CIENTÍFICOS Neurocientí\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(2) \"INVESTIGADORES Y CIENTÍFICOS Neurocientí\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(3) \"TECNOLOGÍA, ECONOMÍA Y GOBIERNO Especial\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(3) \"TECNOLOGÍA, ECONOMÍA Y GOBIERNO Especial\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(4) \"INSTITUCIONES Y NUEVAS GENERACIONES Escu\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(4) \"INSTITUCIONES Y NUEVAS GENERACIONES Escu\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(1) \"Tendencias e investigaciones internacion\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(1) \"Tendencias e investigaciones internacion\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(2) \"Usos prácticos de la inteligencia artifi\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(2) \"Usos prácticos de la inteligencia artifi\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(3) \"Experiencias de escuelas y recomendacion\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(3) \"Experiencias de escuelas y recomendacion\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(4) \"Informes de los grupos de investigación\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(4) \"Informes de los grupos de investigación\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(1) \"¿Puedo participar desde otro país? Sí. L\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(1) \"¿Puedo participar desde otro país? Sí. L\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(2) \"¿Necesito ser investigador? No. Cada per\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(2) \"¿Necesito ser investigador? No. Cada per\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(3) \"¿Cómo se suma una institución? Elige «Re\"",
+    "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(3) \"¿Cómo se suma una institución? Elige «Re\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD\"",
+    "msg": "pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#participa \"SÚMATE A LA COMUNIDAD\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#participa \"SÚMATE A LA COMUNIDAD\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#colmena section.section \"Una comunidad que funciona como \"",
+    "msg": "framed, 108px of #investigacion section.section.g2 \"Nueve líneas de investigación Ca\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#colmena section.section \"Una comunidad que funciona como \""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\"",
+    "msg": "1633px, 1.93 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\"",
+    "msg": "its content fills 12% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#comunidad section.section \"Quiénes forman la comunidad No h\"",
+    "msg": "its content fills 28% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#comunidad section.section \"Quiénes forman la comunidad No h\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#comunidad section.section \"Quiénes forman la comunidad No h\"",
+    "msg": "framed, 13px of #newsletter section.section \"El newsletter semanal de investi\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#comunidad section.section \"Quiénes forman la comunidad No h\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#movimiento \"NADIE SABE TODO. JUNTOS SABEMOS MÁS. Edu\"",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#metodo \"CÓMO INVESTIGA LA COMUNIDAD De un desafí\"",
+    "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "pinned",
+    "where": "section#metodo > div.wrap.mo-ph \"CÓMO INVESTIGA LA COMUNIDAD De un desafí\"",
+    "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
+    "fix": "let the section scroll with the page",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#investigacion \"NUEVE LÍNEAS DE INVESTIGACIÓN\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#hero-h \"INVESTIGACIÓN EDUCATIVA EN RED\"",
+    "msg": "\"INVESTIGACIÓN EDUCATIVA EN RED\": no category known to check it against (pass --category, or write the <title> as \"Name: what it is for whom\")",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#movimiento-h \"NADIE SABE TODO. JUNTOS SABEMOS MÁS.\"",
+    "msg": "\"NADIE SABE TODO. JUNTOS SABEMOS MÁS.\" names no product, part, place or section (13 headings like it; at most one brand line per page) (and 12 more like it: \"UNA COMUNIDAD QUE FUNCIO\", \"CALIDAD EDUCATIVA\", \"INTELIGENCIA ARTIFICIAL\", \"NEUROCIENCIAS Y APRENDIZ\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav.nav--split > div.wrap.nav__inner > div.nav__end > a.btn.btn--primary \"Sumarme\"",
+    "msg": "\"Sumarme\" does not start with a verb (book, buy, try, start, get, see...) (and 8 more like it: \"Sumarme a la colmena\", \"Ver las nueve líneas\", \"SOY DOCENTE\", \"SOY INVESTIGADOR\", ...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "header.nav.nav--split > div.wrap.nav__inner > div.nav__end > a.btn.btn--primary \"Sumarme\"",
+    "msg": "7 labels for one target /index.html#participa: \"Sumarme\", \"Sumarme a la colmena\", \"SOY DOCENTE\", \"SOY INVESTIGADOR\", \"SOY ESPECIALISTA\", \"SOMOS INSTITUCIÓN\", \"Anotarme al newsletter\"",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Sumarme\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#colmena / section#investigacion",
+    "msg": "72px between these sections, -34% against the median 109px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#metodo / section#comunidad",
+    "msg": "149px between these sections, +37% against the median 109px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#newsletter / section#participa",
+    "msg": "72px between these sections, -34% against the median 109px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "ul.cards.cards--more > li.card:nth-of-type(1) > figure.card__pic > img \"future-skills.jpg\"",
+    "msg": "12 photographs in more than one look: lightness from 0.31 to 0.74; saturation from 0.16 to 0.53; the odd one out is future-skills.jpg",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (unsplash): the page credits unsplash; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > a.btn.btn--primary \"Sumarme a la colmena\"",
+    "msg": "\"Sumarme a la colmena\" opens a section headed \"SÚMATE A LA COMUNIDAD\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "h2#newsletter-h \"EL NEWSLETTER SEMANAL DE INVESTIGACIÓN E\"",
+    "msg": "a section heading of 6 words on 4 lines at 54.6px: a paragraph set in display type",
+    "fix": "cut the heading to one short line (2 to 12 words) and move the rest into the text under it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-caption",
+    "where": "section#inicio > div.wrap > div.hero-text > p.hero__cue \"Desplázate para seguir\"",
+    "msg": "a small 13px line is laid over the lower half of the canvas: \"Desplázate para seguir\"; no caption or description under any image, render or visual (house rule)",
+    "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#colmena \"UNA COMUNIDAD QUE FUNCIONA COMO UNA COLM\"",
+    "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#investigacion \"NUEVE LÍNEAS DE INVESTIGACIÓN\"",
+    "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#colmena \"UNA COMUNIDAD QUE FUNCIONA COMO UNA COLM\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) > h3 \"EDUCADORES Y DIRECTIVOS\"",
+    "msg": "h3 headings in 2 sizes, 18px (\"CALIDAD EDUCATIVA\") to 22px (x1.22)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "div.foot__brand > ul.social > li:nth-of-type(4) > a",
+    "msg": "left edge at 204px, 3px off a common edge of its section at 201px (4 elements, like p.foot__title)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#inicio / section#movimiento",
+    "msg": "93px between these sections, -34% against the median 141px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#participa / footer.closing",
+    "msg": "uneven space at the edge of a band: 51px outside its edge, 93px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "section#colmena > div.wrap.grid > figure.brand-panel.span-6 > img \"logo-full.webp\"",
+    "msg": "16 photographs in more than one look: lightness from 0.30 to 0.90; saturation from 0.17 to 0.95; the odd one out is logo-full.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-weight",
+    "where": "div.wrap.mo-ph > div.mo-ph__stage > figure.mo-ph__pic:nth-of-type(3) > img \"student-library.jpg\"",
+    "msg": "10 photographs are 3x or more wider than drawn on the phone, with no srcset: student-library.jpg is 1200px (276 KB, lazy) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 144,
+   "layout": 14
+  }
+ },
+ "open": [
+  {
+   "check": "empty-visual",
+   "where": "section#investigacion > canvas.hive-bg",
+   "msg": "the canvas shows nothing here: with it hidden the screen looks the same (it draws nothing over its ground), so the visitor sees only the ground behind it",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "section#investigacion > canvas.hive-bg"
+   ]
+  },
+  {
+   "check": "spill",
+   "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\"",
+   "msg": "runs 215px past the bottom edge of the panel it sits on (section#comunidad > div.wrap > div.overlap > figure.overlap__band) (and 3 more like it: li.ocard:nth-of-type(2), li.ocard:nth-of-type(3), li.ocard:nth-of-type(4))",
+   "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "spill"
+   ],
+   "wheres": [
+    "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#colmena \"UNA COMUNIDAD QUE FUNCIONA COMO UNA COLM\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on div:nth-of-type(1)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#colmena \"UNA COMUNIDAD QUE FUNCIONA COMO UNA COLM\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#investigacion \"NUEVE LÍNEAS DE INVESTIGACIÓN Cada línea\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on li.card:nth-of-type(1)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#investigacion \"NUEVE LÍNEAS DE INVESTIGACIÓN Cada línea\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD No hace falt\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on li.ocard:nth-of-type(1)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD No hace falt\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#newsletter \"EL NEWSLETTER SEMANAL DE INVESTIGACIÓN E\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on li:nth-of-type(1)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#newsletter \"EL NEWSLETTER SEMANAL DE INVESTIGACIÓN E\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#participa \"SÚMATE A LA COMUNIDAD Completa tus datos\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver) on div:nth-of-type(1)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#participa \"SÚMATE A LA COMUNIDAD Completa tus datos\""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "3 button styles on the page: soft, fill #f8bb16, outline #f8bb16 x4 (\"Sumarme\"); soft, outline #082746 x2 (\"Ver las nueve líneas\"); soft, outline #8fa2b1 x4 (\"SOY DOCENTE\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#movimiento / section#colmena",
+   "msg": "189px between these sections, +73% against the median 109px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#movimiento / section#colmena"
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#comunidad / section#newsletter",
+   "msg": "189px between these sections, +73% against the median 109px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#comunidad / section#newsletter"
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#participa / footer.closing",
+   "msg": "0px between these sections, -100% against the median 109px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#participa / footer.closing"
+   ]
+  },
+  {
+   "check": "photo-print",
+   "where": "section#inicio \"hero-classroom.jpg\"",
+   "msg": "the photograph hero-classroom.jpg is drawn over by a print (a halftone, dither or engraving canvas) in the hero on a service page: its sky and light parts drop out to the page's ground",
+   "fix": "show the photograph plain (in colour, or greyed into the palette with CSS); a print belongs on a software page's secondary picture at most",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-print"
+   ],
+   "wheres": [
+    "section#inicio \"hero-classroom.jpg\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#comunidad \"Quiénes forman la comunidad No hace falt\"",
+   "msg": "the section is 919px tall (1 screens), 19px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#comunidad \"Quiénes forman la comunidad No hace falt\"",
+    "#comunidad section.section \"Quiénes forman la comunidad No h\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#newsletter \"El newsletter semanal de investigación e\"",
+   "msg": "the section starts at 8119px, 19px below the screen grid (9 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#newsletter \"El newsletter semanal de investigación e\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#participa \"Súmate a la comunidad Completa tus datos\"",
+   "msg": "the section starts at 9019px, 19px below the screen grid (10 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#participa \"Súmate a la comunidad Completa tus datos\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer.closing \"Cuando muchas inteligencias trabajan jun\"",
+   "msg": "the section starts at 9919px, 19px below the screen grid (11 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer.closing \"Cuando muchas inteligencias trabajan jun\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#inicio > div.hive-hero__media",
+   "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#inicio > div.hive-hero__media"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#inicio \"9 líneas de investigación abiertas a tod\"",
+   "msg": "the hero holds 2 background layers: one at most (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#inicio \"9 líneas de investigación abiertas a tod\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.closing > a.wa-float",
+   "msg": "a child of section 9 beside its .wrap is no valid background layer: not img, picture, video or canvas; position fixed, not absolute; does not span the screen from 0 to 1440px; runs outside the section box; z-index 11, not 0; covers 6% of the section height, needs 90%; not aria-hidden=\"true\" (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.closing > a.wa-float"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.wrap > div.hero-text > div.hero__text > p.hero__notice \"9 líneas de investigación abiertas a tod\"",
+   "msg": "1 text block starts on a left line at x 90, 10px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.wrap > div.hero-text > div.hero__text > p.hero__notice \"9 líneas de investigación abiertas a tod\""
+   ]
+  },
+  {
+   "check": "nav-covers",
+   "where": "footer.closing > a.wa-float",
+   "msg": "sits on top of the text \"Conectar la inteligencia colectiva inter\" while the page scrolls: part of the line shows beside it",
+   "fix": "make the fixed nav one opaque band across the whole screen, or let it scroll away with the page",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav-covers"
+   ],
+   "wheres": [
+    "footer.closing > a.wa-float"
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#movimiento > div.wrap.grid > figure.develop.span-6",
+   "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#movimiento > div.wrap.grid > figure.develop.span-6"
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(1) \"Misión Conectar la inteligencia colectiv\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(1) \"Misión Conectar la inteligencia colectiv\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(2) \"Fundador Hernán Sardella, investigador y\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows > div:nth-of-type(2) \"Fundador Hernán Sardella, investigador y\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(1) \"Un propósito común Cada integrante aport\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(1) \"Un propósito común Cada integrante aport\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(2) \"Saberes distintos Pedagogía, neurocienci\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(2) \"Saberes distintos Pedagogía, neurocienci\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(3) \"Inteligencia colectiva Las conclusiones \"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(3) \"Inteligencia colectiva Las conclusiones \""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(4) \"Autonomía Cada persona conserva su indep\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(4) \"Autonomía Cada persona conserva su indep\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(5) \"Construcción permanente Investigar, revi\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(5) \"Construcción permanente Investigar, revi\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(6) \"Valor para el ecosistema Lo que se produ\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--hive > div:nth-of-type(6) \"Valor para el ecosistema Lo que se produ\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(1) \"CALIDAD EDUCATIVA Metodologías, evaluaci\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(1) \"CALIDAD EDUCATIVA Metodologías, evaluaci\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(2) \"INTELIGENCIA ARTIFICIAL Sistemas adaptat\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(2) \"INTELIGENCIA ARTIFICIAL Sistemas adaptat\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(3) \"NEUROCIENCIAS Y APRENDIZAJE Atención, me\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.group > ul.cards.cards--lead > li.card:nth-of-type(3) \"NEUROCIENCIAS Y APRENDIZAJE Atención, me\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(1) \"FUTURO DEL TRABAJO Profesiones emergente\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(1) \"FUTURO DEL TRABAJO Profesiones emergente\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(2) \"HABILIDADES HUMANAS Pensamiento crítico,\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(2) \"HABILIDADES HUMANAS Pensamiento crítico,\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(3) \"APRENDER TODA LA VIDA Educación continua\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(3) \"APRENDER TODA LA VIDA Educación continua\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(4) \"EDUCACIÓN Y DESARROLLO Cómo la educación\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(4) \"EDUCACIÓN Y DESARROLLO Cómo la educación\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(5) \"GESTIÓN Y POLÍTICAS PÚBLICAS Recursos, i\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(5) \"GESTIÓN Y POLÍTICAS PÚBLICAS Recursos, i\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(6) \"INCLUSIÓN Y EQUIDAD Barreras territorial\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#investigacion > div.wrap > ul.cards.cards--more > li.card:nth-of-type(6) \"INCLUSIÓN Y EQUIDAD Barreras territorial\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(1) \"EDUCADORES Y DIRECTIVOS Docentes, maestr\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(2) \"INVESTIGADORES Y CIENTÍFICOS Neurocientí\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(2) \"INVESTIGADORES Y CIENTÍFICOS Neurocientí\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(3) \"TECNOLOGÍA, ECONOMÍA Y GOBIERNO Especial\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(3) \"TECNOLOGÍA, ECONOMÍA Y GOBIERNO Especial\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(4) \"INSTITUCIONES Y NUEVAS GENERACIONES Escu\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.overlap > ul.overlap__cards > li.ocard:nth-of-type(4) \"INSTITUCIONES Y NUEVAS GENERACIONES Escu\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(1) \"Tendencias e investigaciones internacion\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(1) \"Tendencias e investigaciones internacion\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(2) \"Usos prácticos de la inteligencia artifi\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(2) \"Usos prácticos de la inteligencia artifi\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(3) \"Experiencias de escuelas y recomendacion\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(3) \"Experiencias de escuelas y recomendacion\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(4) \"Informes de los grupos de investigación\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > ul.ticks > li:nth-of-type(4) \"Informes de los grupos de investigación\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(1) \"¿Puedo participar desde otro país? Sí. L\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(1) \"¿Puedo participar desde otro país? Sí. L\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(2) \"¿Necesito ser investigador? No. Cada per\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(2) \"¿Necesito ser investigador? No. Cada per\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(3) \"¿Cómo se suma una institución? Elige «Re\"",
+   "msg": "starts \"opacity\" (0.8 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.span-6.copy > dl.rows.rows--faq > div:nth-of-type(3) \"¿Cómo se suma una institución? Elige «Re\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD\"",
+   "msg": "pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#comunidad \"QUIÉNES FORMAN LA COMUNIDAD\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#participa \"SÚMATE A LA COMUNIDAD\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#participa \"SÚMATE A LA COMUNIDAD\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#colmena section.section \"Una comunidad que funciona como \"",
+   "msg": "framed, 108px of #investigacion section.section.g2 \"Nueve líneas de investigación Ca\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#colmena section.section \"Una comunidad que funciona como \""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\"",
+   "msg": "1633px, 1.93 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\"",
+   "msg": "its content fills 12% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#investigacion section.section.g2 \"Nueve líneas de investigación Ca\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#comunidad section.section \"Quiénes forman la comunidad No h\"",
+   "msg": "its content fills 28% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#comunidad section.section \"Quiénes forman la comunidad No h\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#comunidad section.section \"Quiénes forman la comunidad No h\"",
+   "msg": "framed, 13px of #newsletter section.section \"El newsletter semanal de investi\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#comunidad section.section \"Quiénes forman la comunidad No h\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "placeholder",
+   "where": "h2#movimiento-h \"NADIE SABE TODO. JUNTOS SABEMOS MÁS.\"",
+   "msg": "\"TODO\" is a placeholder left on the page",
+   "fix": "write the real words: take the name or figure from the brief, or remove the claim; no bracketed placeholder ships",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "placeholder"
+   ],
+   "wheres": [
+    "h2#movimiento-h \"NADIE SABE TODO. JUNTOS SABEMOS MÁS.\""
+   ],
+   "reason": "pagina en espanol: TODO es la palabra todo (Nadie sabe todo) puesta en mayusculas por el estilo, no un marcador pendiente"
+  },
+  {
+   "check": "card-layout",
+   "where": "section#investigacion > div.wrap > ul.cards.cards--more \"FUTURO DEL TRABAJO Profesiones emergente\"",
+   "msg": "6 of 6 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+   "fix": "a card layout at most twice on a page: build the other sections another way",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-layout"
+   ],
+   "wheres": [
+    "section#investigacion > div.wrap > ul.cards.cards--more \"FUTURO DEL TRABAJO Profesiones emergente\""
+   ],
+   "reason": "las nueve lineas de investigacion son fichas de fotografia (la grilla de trabajos del plan de servicio), cada una con su propia foto; no hay fragmento de interfaz que variar"
+  }
+ ],
+ "warnCount": 26,
+ "at": "2026-12-04T20:12:03.762Z",
+ "session": "f48b70e7-76de-4334-99f5-f912d518f5ba",
+ "manual": true,
+ "openTold": true
+}
